@@ -1,0 +1,4 @@
+interface:
+  display_name: "Win Exec"
+  short_description: "Run Windows-host commands from WSL2 with toolchain bootstrap."
+  default_prompt: "Use the bundled bridge to execute Windows commands from WSL2, especially Visual Studio and MSVC workflows."
